@@ -30,7 +30,7 @@ images: ["victoria.jpg"]
 
 {{<figure src="bed.jpg" title="旅馆的床真的好窄，感觉跟东京、耶路撒冷比也是不遑多让。">}}
 
-## 第一天：肯辛顿宫和花园
+## 第1天：肯辛顿宫和花园
 
 <iframe src="https://www.google.com/maps/embed?pb=!1m52!1m12!1m3!1d4968.039506181015!2d-0.18537210546071395!3d51.49450500000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m37!3e2!4m5!1s0x4876055e04e36c63%3A0x9c5d0f00b1dffb4b!2sGloucester%20Road%20station%2C%20South%20Kensington%2C%20London%2C%20%E8%8B%B1%E5%9B%BD!3m2!1d51.4947409!2d-0.18283169999999999!4m5!1s0x48760dcae7950fef%3A0x89e65c2abc2c3f87!2z6IKv6L6b6aG_5a6rIOiLseWbvSBMb25kb24sIEtlbnNpbmd0b24gR2FyZGVucywg6YKu5pS_57yW56CBOiBXOCA0UFg!3m2!1d51.504975699999996!2d-0.187681!4m5!1s0x48760dcae7950fef%3A0xd4b768cb30fdcc31!2sThe%20Orangery%20Restaurant%2C%20Kensington%20Palace%20Gardens%2C%20London%20W8%204PX%E8%8B%B1%E5%9B%BD!3m2!1d51.5065855!2d-0.1877335!4m5!1s0x48760ffd7b027efd%3A0xe6a08166bb10ac12!2sDiana%20Princess%20of%20Wales%20Memorial%20Playground%2C%20Kensington%20Gardens%2C%20Broad%20Walk%2C%20London%20W2%204RU%E8%8B%B1%E5%9B%BD!3m2!1d51.5087871!2d-0.1879102!4m5!1s0x4876055b21867ad1%3A0x5efe9cee35da2fd9!2z55qH5a626Zi_5bCU5Lyv54m56Z-z5LmQ5Y6FIOiLseWbvSBMb25kb24sIEtlbnNpbmd0b24gR29yZSwg6YKu5pS_57yW56CBOiBTVzcgMkFQ!3m2!1d51.5009088!2d-0.177366!4m5!1s0x48760567da220a01%3A0x31911b371c692e86!2sImperial%20College%20London%2C%20Exhibition%20Rd%2C%20South%20Kensington%2C%20London%20SW7%202AZ%E8%8B%B1%E5%9B%BD!3m2!1d51.4988222!2d-0.1748735!5e0!3m2!1szh-CN!2sus!4v1794884738328!5m2!1szh-CN!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
