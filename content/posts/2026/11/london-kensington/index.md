@@ -5,6 +5,8 @@ tags: ["London", "Europe", "UK", "Travel"]
 images: ["victoria.jpg"]
 ---
 
+(Translated from the Chinese version with the help of LLM.)
+
 ## Itinerary at a Glance
 
 Parents with school-age kids know what the biggest headache is: school holidays. A week off for spring break — where do you go to kill some time?
