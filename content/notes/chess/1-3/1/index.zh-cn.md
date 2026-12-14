@@ -11,7 +11,7 @@ images: []
 
 1. 看讲义
 2. 看视频回放
-3. 剪辑有趣片段上传YouTube
+3. 剪辑有趣片段上传YouTube （ffmpeg -i input.mp4 -ss 00:01:30 -to 00:03:45 -c copy output.mp4）
 4. 做作业
 5. 对比答案
 6. 看下一节课的作业讲解
