@@ -1,5 +1,5 @@
 ---
-title: "London Trip, Spring Break 2025 – Part 2"
+title: "London Spring Break 2025 – Part 2"
 date: 2026-11-26T21:21:24-05:00
 tags: ["London", "Europe", "UK", "Travel"]
 images: [victoria.jpg]

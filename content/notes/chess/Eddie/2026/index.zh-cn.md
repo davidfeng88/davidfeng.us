@@ -1,7 +1,7 @@
 ---
 title: "Eddie 2026象棋对局记录"
 date: 2026-10-17T16:09:13-04:00
-tags: ["象棋"]
+tags: ["chess"]
 images: []
 ---
 

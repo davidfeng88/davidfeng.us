@@ -1,7 +1,7 @@
 ---
 title: "David 2025下半年象棋对局记录"
 date: 2026-10-17T15:05:47-04:00
-tags: ["象棋"]
+tags: ["chess"]
 images: []
 ---
 
