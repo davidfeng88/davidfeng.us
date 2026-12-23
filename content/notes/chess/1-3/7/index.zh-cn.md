@@ -24,26 +24,3 @@ images: []
 3. Nxe4 d6 (黑方赶白方的马)
 4. Nf3 Nxe5
 5. Qe2 Qe7
-
-HW
-
-Q&A
-
-1. Bg6+, Kd8
-2. Nf7+, Ke8
-
-
-Puzzle
-
-1. 1. Qa3+ Kb8 2. Qd6+ Ka8 
-
-2. 1. Qxc8+ Kh7 2. ???
-
-3 ????
-
-4 ???
-
-5 ???
-
-6 1. Rc8+
-
